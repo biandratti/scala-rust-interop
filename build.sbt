@@ -42,7 +42,7 @@ lazy val scalaModule = project
           )
         )
     },
-    libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+    libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
   )
 
 lazy val rustModule = project
